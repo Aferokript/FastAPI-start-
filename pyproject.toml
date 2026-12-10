@@ -1,0 +1,15 @@
+[project]
+name="FastAPI_start"
+version='1.0.0'
+description = "Мой первый проект на FastAPI"
+authors = [{ name = "Кирилл", email = "alberto.cardinale@bk.ru" }]
+dependencies = [
+    'fastapi==0.162.5',
+    "requests>=2.34.2",
+    "editorconfig>= 0.17.1",
+    "editorconfig-checker>=3.11.1",
+    "black>=26.10.1",
+    "ruff>=0.17.7",
+]
+requires-python = ">=3.10"
+
